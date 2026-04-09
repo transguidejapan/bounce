@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>{{ page.title | default: site.title }}</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="{{ '/assets/images/logo.svg' | relative_url }}" />
+		<link rel="alternate icon" href="{{ '/favicon.ico' | relative_url }}" />
+		<link rel="stylesheet" href="{{ '/style.css' | relative_url }}" />
+		<script defer src="{{ '/script.js' | relative_url }}"></script>
+	</head>
+	<body>
+		{{ content }}
+	</body>
+</html>

@@ -1,0 +1,19 @@
+title: transguide.jp
+description: "Temporary GitHub Pages site for transguide.jp"
+
+baseurl: ""
+url: https://transguide.jp
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - CNAME
+  - bin
+  - Gemfile
+  - Gemfile.lock
+  - README.md
