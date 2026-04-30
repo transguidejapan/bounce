@@ -1,8 +1,8 @@
 title: transguide.jp
 description: "Temporary GitHub Pages site for transguide.jp"
 
-baseurl: ""
-url: https://transguide.jp
+baseurl: ''
+url: https://bounce.transguide.jp
 
 defaults:
   - scope:
