@@ -6,7 +6,7 @@ url: https://bounce.transguide.jp
 
 defaults:
   - scope:
-      path: ""
+      path: ''
       type: pages
     values:
       layout: default
